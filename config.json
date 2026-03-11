@@ -1,0 +1,17 @@
+{
+  "params":
+  {
+    "local_server": "True",
+    "local_uri": "C:/Users/Zubiya Tabassum/OneDrive/Desktop/databases/codingJourney.sqlite",
+    "prod_uri": "C:/Users/Zubiya Tabassum/OneDrive/Desktop/databases/codingJourney.sqlite",
+    "fb_url": "https://www.facebook.com/codingjourney",
+    "tw_url": "https://www.twitter.com/codingjourney",
+    "gh_url": "https://www.github.com/codingjourney",
+    "about_text": "I am Zubiya Sheikh, a BCA student passionate about coding.\nPython is my favorite language, though I have explored others too.\nI am learning SQL, Flask, and SQLAlchemy to build real projects.\nDebugging and fixing errors taught me patience and persistence.\nThis blog shares my journey — both struggles and successes.\nMy goal is to grow into a confident, independent developer.\n\n\n",
+    "no_of_posts": 5,
+    "blog_name" : "Coding Journey",
+    "admin_user": "zubiya",
+    "admin_password": "zubi123"
+  }
+
+}

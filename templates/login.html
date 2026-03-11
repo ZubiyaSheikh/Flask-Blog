@@ -1,0 +1,51 @@
+{% extends "layout.html" %}
+{% block body %}
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="auto">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Signin Template · Bootstrap v5.3</title>
+  <link href="/docs/5.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .form-signin {
+      max-width: 450px;   /* wider than default */
+      padding: 2rem;      /* more breathing room */
+    }
+  </style>
+</head>
+<body>
+  <div class="d-flex justify-content-center align-items-center vh-100 bg-light">
+    <main class="form-signin bg-white shadow rounded" action="dashboard" method="post">
+      <form>
+        <img class="mb-4 mx-auto d-block" 
+     src="https://getbootstrap.com/docs/5.3/assets/brand/bootstrap-logo.svg" 
+     alt="Bootstrap Logo" width="80" height="65">
+
+        <h1 class="h3 mb-3 fw-bold text-center">Admin login</h1>
+
+        <div class="form-floating mb-3">
+          <input type="text" class="form-control" id="uname"  name="uname "placeholder="name@example.com">
+          <label for="uname">Email address</label>
+        </div>
+
+        <div class="form-floating mb-3">
+          <input type="password" class="form-control" id="pass" name="pass" placeholder="Password">
+          <label for="pass">Password</label>
+        </div>
+
+        <div class="form-check text-start mb-3">
+          <input class="form-check-input" type="checkbox" value="remember-me" id="checkDefault">
+          <label class="form-check-label" for="checkDefault">Remember me</label>
+        </div>
+
+        <button class="btn btn-primary w-100 py-2 mb-3" type="submit">Sign in</button>
+
+        <p class="mt-3 mb-0 text-muted text-center">&copy; {{params['Zubiya']}} 2020–2030 My Coding Journey</p>
+      </form>
+    </main>
+  </div>
+  <script src="/docs/5.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+{% endblock %}
